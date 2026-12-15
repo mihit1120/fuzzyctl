@@ -1,0 +1,12 @@
+[package]
+name = "fuzzyctl"
+version = "0.1.0"
+edition = "2021"
+description = "Fuzzy file finder with live preview"
+license = "MIT"
+repository = "https://github.com/mihit1120/fuzzyctl"
+readme = "README.md"
+
+[profile.release]
+lto = true
+strip = true
